@@ -1,49 +1,55 @@
 ﻿{
-    "name":  "@pgveil/mcp",
-    "version":  "1.0.0",
-    "type":  "module",
-    "description":  "Zero-dependency local MCP (Model Context Protocol) server for Cursor, Claude Code, Antigravity, Windsurf, and GitHub Copilot: scans PostgreSQL \u0026 SQL Server DDL for PII, generates masking.yaml, validates StrictPIIGuard rules, and checks schema drift 100% locally.",
-    "bin":  {
-                "pgveil-mcp":  "./dist/cli.mjs"
-            },
-    "main":  "./dist/index.mjs",
-    "types":  "./dist/index.d.ts",
-    "exports":  {
-                    ".":  {
-                              "types":  "./dist/index.d.ts",
-                              "import":  "./dist/index.mjs"
-                          }
-                },
-    "files":  [
-                  "dist",
-                  "README.md"
-              ],
-    "scripts":  {
-                    "start":  "node ./dist/cli.mjs"
-                },
-    "repository":  {
-                       "type":  "git",
-                       "url":  "git+https://github.com/irstefan-ai/pgveil-mcp.git"
-                   },
-    "homepage":  "https://pgveil.com/en/sdks",
-    "bugs":  {
-                 "url":  "https://github.com/irstefan-ai/pgveil-mcp/issues"
-             },
-    "engines":  {
-                    "node":  "\u003e=20.0.0"
-                },
-    "keywords":  [
-                     "pgveil",
-                     "mcp",
-                     "model-context-protocol",
-                     "cursor",
-                     "claude-code",
-                     "antigravity",
-                     "postgresql",
-                     "sql-server",
-                     "pii-masking",
-                     "gdpr",
-                     "dora"
-                 ],
-    "license":  "MIT"
+  "name": "@pgveil/mcp",
+  "version": "1.1.0",
+  "type": "module",
+  "description": "Zero-dependency local MCP server for Cursor, Claude Code, Antigravity & Copilot: 7 local tools for Postgres/MSSQL/MySQL/Oracle/MongoDB PII scanning, SARIF, Tonic.ai migration, flat-file masking & AI/RAG PII redaction.",
+  "bin": {
+    "pgveil-mcp": "./dist/cli.mjs"
+  },
+  "main": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "start": "node ./dist/cli.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/irstefan-ai/pgveil-mcp.git"
+  },
+  "homepage": "https://pgveil.com/en/sdks",
+  "bugs": {
+    "url": "https://github.com/irstefan-ai/pgveil-mcp/issues"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "pgveil",
+    "mcp",
+    "model-context-protocol",
+    "cursor",
+    "claude-code",
+    "antigravity",
+    "postgresql",
+    "sql-server",
+    "mysql",
+    "oracle",
+    "mongodb",
+    "sarif",
+    "tonic-migrator",
+    "pii-masking",
+    "ai-privacy-guard",
+    "gdpr",
+    "dora"
+  ],
+  "license": "MIT"
 }
