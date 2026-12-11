@@ -1,10 +1,9 @@
 {
   "name": "pgveil-pii-anonymizer",
-  "version": "1.1.0",
-  "description": "Audit PostgreSQL and SQL schemas for GDPR/DORA PII and generate deterministic, referentially intact staging anonymization scripts.",
+  "version": "1.1.1",
+  "description": "Audit PostgreSQL and SQL schemas for GDPR and DORA PII and generate deterministic, referentially intact staging anonymization scripts.",
   "author": {
-    "name": "Pgveil",
-    "url": "https://pgveil.com"
+    "name": "Pgveil"
   },
   "homepage": "https://pgveil.com/en/sdks",
   "repository": "https://github.com/irstefan-ai/pgveil-mcp",
