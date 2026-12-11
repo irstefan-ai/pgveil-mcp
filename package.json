@@ -1,6 +1,7 @@
 ﻿{
   "name": "@pgveil/mcp",
-  "version": "1.1.0",
+  "version": "1.1.1",
+  "mcpName": "io.github.irstefan-ai/pgveil",
   "type": "module",
   "description": "Zero-dependency local MCP server for Cursor, Claude Code, Antigravity & Copilot: 7 local tools for Postgres/MSSQL/MySQL/Oracle/MongoDB PII scanning, SARIF, Tonic.ai migration, flat-file masking & AI/RAG PII redaction.",
   "bin": {

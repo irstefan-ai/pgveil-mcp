@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.irstefan-ai/pgveil",
+  "description": "Local SQL PII scanner, GDPR/DORA masking.yaml generator, CSV/JSONL masker & AI prompt redactor.",
+  "version": "1.1.1",
+  "repository": {
+    "url": "https://github.com/irstefan-ai/pgveil-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@pgveil/mcp",
+      "version": "1.1.1",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
