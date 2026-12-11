@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "pgveil-pii-anonymizer",
+  "version": "1.1.0",
+  "description": "Zero-dependency local SQL PII scanner, PostgreSQL staging anonymizer, CSV/JSONL masker, and LLM prompt PII redactor.",
+  "author": {
+    "name": "Pgveil",
+    "url": "https://pgveil.com"
+  },
+  "homepage": "https://pgveil.com/en/sdks",
+  "repository": "https://github.com/irstefan-ai/pgveil-mcp",
+  "license": "MIT",
+  "keywords": ["postgresql", "gdpr", "dora", "pii", "anonymization", "data-masking", "mcp"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Pgveil SQL PII Anonymizer",
+    "shortDescription": "Local SQL PII scanner, PostgreSQL GDPR staging anonymizer & CSV/JSONL masker.",
+    "longDescription": "Scan PostgreSQL, SQL Server, MySQL, Oracle, and MongoDB schemas for GDPR/DORA PII 100% locally with zero API keys, generate deterministic PostgreSQL pgcrypto anonymization SQL scripts, mask CSV/JSONL files, and redact PII from logs or prompts.",
+    "developerName": "Pgveil",
+    "category": "Security & Privacy",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://pgveil.com",
+    "defaultPrompt": [
+      "Scan my database migrations for PII columns and generate a deterministic PostgreSQL staging anonymization script."
+    ]
+  }
+}

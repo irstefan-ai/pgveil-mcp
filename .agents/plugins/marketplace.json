@@ -1,0 +1,23 @@
+{
+  "name": "pgveil-marketplace",
+  "owner": {
+    "name": "Pgveil"
+  },
+  "metadata": {
+    "description": "Zero-dependency local SQL PII scanner, GDPR/DORA data masking & PostgreSQL staging anonymizer for OpenAI Codex."
+  },
+  "plugins": [
+    {
+      "name": "pgveil-pii-anonymizer",
+      "source": {
+        "source": "local",
+        "path": "."
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Security & Privacy"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "pgveil-pii-anonymizer",
+  "version": "1.1.0",
+  "description": "Zero-dependency local PII scanner, GDPR/DORA PostgreSQL & SQL data masking, CSV/JSONL anonymizer, and LLM prompt redactor (@pgveil/mcp).",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "pgveil": {
+      "command": "node",
+      "args": ["${extensionPath}/dist/cli.mjs"]
+    }
+  }
+}

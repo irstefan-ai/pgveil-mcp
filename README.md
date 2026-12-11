@@ -4,7 +4,26 @@ Zero-dependency local **Model Context Protocol (MCP)** stdio server for **Cursor
 
 Allows AI coding agents to automatically scan **PostgreSQL**, **SQL Server / Azure SQL**, **MySQL 8 / MariaDB**, **Oracle 19c/23ai**, and **MongoDB (`$jsonSchema`)** migrations for GDPR / DORA PII columns, emit **SARIF 2.1.0**, import **Tonic.ai Structural** workspaces, mask **CSV / JSONL** flat files deterministically, redact PII from prompts/logs, and prevent `StrictPIIGuard` (`exit code 10`) schema-drift failures before committing — **100% locally in memory with zero external network calls**.
 
-## Configure in Cursor / Claude Code / Antigravity (`mcp.json`)
+## Install as AI Agent Plugin (Gemini / Claude / OpenAI Codex / Cursor)
+
+- **Google Gemini CLI (Official Extensions Gallery):**
+  ```bash
+  gemini extensions install https://github.com/irstefan-ai/pgveil-mcp
+  ```
+- **Anthropic Claude Code:**
+  ```bash
+  /plugin marketplace add irstefan-ai/pgveil-mcp
+  ```
+- **OpenAI Codex CLI:**
+  ```bash
+  codex plugin marketplace add irstefan-ai/pgveil-mcp
+  ```
+- **Universal Agent Skills (`skills.sh` / Cursor / Windsurf / Antigravity):**
+  ```bash
+  npx skills add irstefan-ai/pgveil-mcp
+  ```
+
+## Configure Directly in `mcp.json`
 
 ```json
 {

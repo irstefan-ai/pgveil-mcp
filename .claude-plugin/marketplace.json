@@ -1,0 +1,22 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "pgveil-marketplace",
+  "description": "Zero-dependency local SQL PII scanner, GDPR/DORA data masking & PostgreSQL staging anonymizer for Claude Code.",
+  "owner": {
+    "name": "Pgveil",
+    "url": "https://pgveil.com"
+  },
+  "plugins": [
+    {
+      "name": "pgveil-pii-anonymizer",
+      "description": "Scan SQL schemas for PII, generate deterministic PostgreSQL anonymization scripts, mask CSV/JSONL files, and redact PII locally.",
+      "author": {
+        "name": "Pgveil"
+      },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/irstefan-ai/pgveil-mcp.git"
+      }
+    }
+  ]
+}

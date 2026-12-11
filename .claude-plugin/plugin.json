@@ -1,0 +1,14 @@
+{
+  "name": "pgveil-pii-anonymizer",
+  "displayName": "Pgveil — SQL PII Scanner & GDPR Staging Anonymizer",
+  "version": "1.1.0",
+  "description": "100% local, zero-key SQL PII scanner, PostgreSQL pgcrypto/anon staging anonymizer, CSV/JSONL masker, and prompt PII redactor.",
+  "author": {
+    "name": "Pgveil",
+    "url": "https://pgveil.com"
+  },
+  "homepage": "https://pgveil.com/en/sdks",
+  "repository": "https://github.com/irstefan-ai/pgveil-mcp",
+  "license": "MIT",
+  "keywords": ["postgresql", "gdpr", "dora", "pii", "anonymization", "data-masking", "mcp"]
+}
