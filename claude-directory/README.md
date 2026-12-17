@@ -1,7 +1,17 @@
 # Pgveil — PostgreSQL PII Anonymizer & GDPR Staging Snapshots
 
-Official Claude plugin for Pgveil — audit PostgreSQL, SQL Server, MySQL, and MariaDB schemas for GDPR Article 25 and DORA Articles 28–30 personal data (PII), and generate deterministic, referentially intact staging anonymization SQL scripts (HMAC digests, Luhn-valid test cards, ISO-13616 Mod-97 SEPA IBANs, and role-based masking security labels).
+Official integration for [Pgveil](https://pgveil.com) — audit PostgreSQL, SQL Server, MySQL, and MariaDB schemas for GDPR Article 25 and DORA Articles 28–30 personal data (PII), and generate deterministic, referentially intact staging anonymization SQL scripts with HMAC digests, Luhn-valid test cards, ISO-13616 Mod-97 SEPA IBANs, and role-based masking security labels.
+
+## Data & Privacy
+
+This integration provides a pure local workflow skill with no remote server calls and transmits no database rows, credentials, or schema definitions to any third-party service. Every generated anonymization script includes a fail-closed production database name guard before modifying any table.
 
 ## Included Skill
 
-- **PostgreSQL PII Anonymizer:** Scans `CREATE TABLE`, `ALTER TABLE`, and ORM schema definitions for personal data columns and outputs transaction-wrapped PostgreSQL anonymization SQL with a fail-closed production database guard.
+- **pgveil-postgres-anonymizer** — Scans `CREATE TABLE`, `ALTER TABLE`, and ORM schema definitions (Prisma, Drizzle, TypeORM, Knex, Alembic) for direct identifiers, tax IDs, payment fields, authentication columns, and JSONB payloads, then generates transaction-wrapped `pgcrypto` or `PostgreSQL Anonymizer` (`anon`) staging SQL scripts that preserve `UNIQUE` and foreign-key constraints.
+
+## Links
+
+- [Documentation](https://pgveil.com/en/sdks)
+- [Privacy Policy](https://pgveil.com/en/privacy)
+- License: MIT
