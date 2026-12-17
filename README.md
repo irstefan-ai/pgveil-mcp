@@ -2,6 +2,8 @@
 
 Zero-dependency local **Model Context Protocol (MCP)** stdio server for AI coding editors.
 
+> **Design-Time vs. Runtime Guarantee:** Schema-only authoring helper — zero production rows ever leave your VPC; runtime masking executes deterministically with Zero-AI.
+
 Allows database engineers to scan **PostgreSQL**, **SQL Server / Azure SQL**, **MySQL 8 / MariaDB**, **Oracle 19c/23ai**, and **MongoDB (JSON Schema)** migrations for GDPR and DORA PII columns, emit **SARIF 2.1.0**, import **Tonic Structural** workspaces, mask **CSV / JSONL** flat files deterministically, redact PII from prompts and logs, and prevent `StrictPIIGuard` (`exit code 10`) schema-drift failures before committing — **100% locally in memory with zero external network calls**.
 
 ## Documentation & Guides

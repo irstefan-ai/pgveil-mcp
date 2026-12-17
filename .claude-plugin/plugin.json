@@ -1,8 +1,8 @@
 {
   "name": "pgveil-pii-anonymizer",
   "displayName": "Pgveil — SQL PII Scanner & GDPR Staging Anonymizer",
-  "version": "1.1.0",
-  "description": "100% local, zero-key SQL PII scanner, PostgreSQL pgcrypto/anon staging anonymizer, CSV/JSONL masker, and prompt PII redactor.",
+  "version": "1.1.1",
+  "description": "Schema-only authoring helper — zero production rows ever leave your VPC; runtime masking executes deterministically with Zero-AI. 100% local SQL PII scanner, pgcrypto/anon generator & CSV/JSONL masker.",
   "author": {
     "name": "Pgveil",
     "url": "https://pgveil.com"

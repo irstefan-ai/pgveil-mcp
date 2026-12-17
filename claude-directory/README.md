@@ -4,6 +4,8 @@ Official integration for [Pgveil](https://pgveil.com) — audit PostgreSQL, SQL 
 
 ## Data & Privacy
 
+**Schema-only authoring helper — zero production rows ever leave your VPC; runtime masking executes deterministically with Zero-AI.**
+
 This integration provides a pure local workflow skill with no remote server calls and transmits no database rows, credentials, or schema definitions to any third-party service. Every generated anonymization script includes a fail-closed production database name guard before modifying any table.
 
 ## Included Skill
